@@ -10,8 +10,9 @@
 ## 题目日志
 |标题列表|难度指数|味觉难度| 烹饪日期|
 |:---:|:---:|:---:|:---:|
-|[Redstone?](question/Redstone.md)|800| 🍬 棉花糖| Sep.06.2025|
+|[Redstone?](question/Redstone.md)|800|🍬 棉花糖| Sep.06.2025|
 |[Number Maze](question/number_maze.md)|1200|🍙 饭团| Nov.24.2025|
+|[Domino Piling](question/domino_piling.md)|800|🍬 棉花糖| Dec.06.2026|
 
 ## 注：味觉难度等级说明
 - 🍬 棉花糖难度 —— 800~1000
